@@ -129,8 +129,10 @@ npm run lint
 
 ### 每天開發流程 (每次開發都要做)
 
--說明: 在自己本機完成修改 → commit → push 自己的分支到遠端（線上）
+-說明: 切換到分支 → 在自己本機完成修改 → commit → push 自己的分支到遠端（線上）
 
+- git branch
+- git checkout issue/編號
 - git add .
 - git commit -m "fix: 修正測驗頁面跳轉錯誤" (範例)
 - git push origin issue/編號
