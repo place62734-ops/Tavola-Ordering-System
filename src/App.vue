@@ -1,11 +1,16 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import IntroView from "../src/views/IntroView.vue";
+// import { useRoute } from "vue-router";
+// import { computed, onMounted, watch } from "vue";
+
+// 取得當前路由
+// const route = useRoute();
+</script>
 
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <main>
+    <IntroView />
+  </main>
 </template>
 
 <style scoped></style>

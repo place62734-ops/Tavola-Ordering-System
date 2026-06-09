@@ -1,8 +1,43 @@
-import { createRouter, createWebHistory } from 'vue-router'
+import { createRouter, createWebHistory } from "vue-router";
+import IntroView from "../views/IntroView.vue";
+import MenuView from "../views/MenuView.vue";
+import CartView from "../views/CartView.vue";
+import CheckoutView from "../views/CheckoutView.vue";
+
+const routes = [
+  {
+    path: "/", // URL 地址，使用者訪問此頁面時的路徑
+    name: "Intro", // 路由名稱，可用來程式跳頁（router.push({ name: "HomePage" })）
+    component: IntroView, // 對應的頁面元件，會渲染到 <router-view />
+  },
+  {
+    path: "/menu",
+    name: "Menu",
+    component: MenuView,
+    meta: { title: "菜單" },
+  },
+  {
+    path: "/cart",
+    name: "Cart",
+    component: CartView,
+    meta: { title: "購物車" },
+  },
+  {
+    path: "/checkout",
+    name: "Checkout",
+    component: CheckoutView,
+    meta: { title: "結帳" },
+  },
+];
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes: [],
-})
 
-export default router
+  // 🎯 頁面切換時永遠回到頂部
+  scrollBehavior() {
+    return { top: 0, behavior: "smooth" };
+  },
+});
+
+export default router;
