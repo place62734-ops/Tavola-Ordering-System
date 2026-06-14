@@ -32,7 +32,7 @@ const routes = [
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
-  routes: [],
+  routes: routes,
 
   // 🎯 頁面切換時永遠回到頂部
   scrollBehavior() {
