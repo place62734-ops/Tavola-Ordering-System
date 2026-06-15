@@ -52,7 +52,7 @@
       class="lg:hidden fixed bottom-0 left-0 right-0 bg-[#e4e2e2] border-t border-[#e1bfb5]/30 flex justify-around items-center h-20 px-4 z-50"
     >
       <a
-        v-for="item in mobileNavItems"
+        v-for="item in navItems"
         :key="item.name"
         href="#"
         :class="[
@@ -188,13 +188,6 @@ const navItems = ref([
   { name: "recommend", label: "Recommendations", icon: "star", active: false },
   { name: "orders", label: "My Orders", icon: "receipt_long", active: false },
   { name: "ai", label: "AI Recommendations", icon: "smart_toy", active: false },
-]);
-
-const mobileNavItems = ref([
-  { name: "menu", label: "Menu", icon: "restaurant_menu", active: true },
-  { name: "suggest", label: "Suggest", icon: "star", active: false },
-  { name: "orders", label: "Orders", icon: "receipt_long", active: false },
-  { name: "service", label: "Service", icon: "notifications", active: false },
 ]);
 
 // --- Category ---

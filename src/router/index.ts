@@ -1,8 +1,8 @@
 import { createRouter, createWebHistory } from "vue-router";
 import IntroView from "../views/IntroView.vue";
 import MenuView from "../views/MenuView.vue";
-import CartView from "../views/CartView.vue";
 import CheckoutView from "../views/CheckoutView.vue";
+import OrderCompleteView from "../views/OrderCompleteView.vue";
 
 const routes = [
   {
@@ -17,16 +17,16 @@ const routes = [
     meta: { title: "菜單" },
   },
   {
-    path: "/cart",
-    name: "Cart",
-    component: CartView,
-    meta: { title: "購物車" },
-  },
-  {
     path: "/checkout",
     name: "Checkout",
     component: CheckoutView,
     meta: { title: "結帳" },
+  },
+  {
+    path: "/order-complete/:id",
+    name: "OrderComplete",
+    component: OrderCompleteView,
+    meta: { title: "訂單完成" },
   },
 ];
 
