@@ -31,7 +31,7 @@
       </nav>
 
       <!-- Bottom Actions -->
-      <div class="mt-auto space-y-1 border-t border-white/10 pt-6">
+      <!-- <div class="mt-auto space-y-1 border-t border-white/10 pt-6">
         <button
           class="w-full flex items-center gap-4 text-[#594139] hover:text-white hover:bg-white/5 p-4 px-8 transition-colors duration-200"
         >
@@ -44,7 +44,7 @@
           <span class="material-symbols-outlined">language</span>
           <span class="text-sm font-semibold">Language</span>
         </button>
-      </div>
+      </div> -->
     </aside>
 
     <!-- Mobile Bottom Nav -->
@@ -149,7 +149,7 @@
               <div class="flex justify-between items-center mt-4">
                 <span class="text-lg font-semibold text-[#ab3500]">${{ item.price }}</span>
                 <button
-                  @click="addToCart(item)"
+                  @click="addToCart()"
                   class="w-10 h-10 rounded-lg border-2 border-[#e1bfb5] text-[#ab3500] flex items-center justify-center hover:bg-[#ab3500] hover:text-white hover:border-[#ab3500] transition-all active:scale-90"
                 >
                   <span class="material-symbols-outlined text-lg">add</span>
@@ -185,7 +185,6 @@ import { ref, computed } from "vue";
 // --- Nav Data ---
 const navItems = ref([
   { name: "menu", label: "Menu", icon: "restaurant_menu", active: true },
-  { name: "recommend", label: "Recommendations", icon: "star", active: false },
   { name: "orders", label: "My Orders", icon: "receipt_long", active: false },
   { name: "ai", label: "AI Recommendations", icon: "smart_toy", active: false },
 ]);
@@ -211,9 +210,9 @@ const searchQuery = ref("");
 // --- Cart ---
 const cartCount = ref(0);
 const showToast = ref(false);
-let toastTimer = null;
+let toastTimer: ReturnType<typeof setTimeout> | null = null;
 
-const addToCart = (item) => {
+const addToCart = () => {
   cartCount.value++;
   showToast.value = true;
   if (toastTimer) clearTimeout(toastTimer);
