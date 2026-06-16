@@ -1,10 +1,10 @@
 <script setup lang="ts">
 // import IntroView from "../src/views/IntroView.vue";
-import { useRoute } from "vue-router";
+// import { useRoute } from "vue-router";
 // import { computed, onMounted, watch } from "vue";
 
 // 取得當前路由
-const route = useRoute();
+// const route = useRoute();
 
 // 確保動畫完成後頁面可見
 // const onAfterEnter = (e) => {
