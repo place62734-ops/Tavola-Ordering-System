@@ -12,7 +12,7 @@ export const insertOrder = async (
   total: number,
 ): Promise<Order> => {
   const { data, error } = await supabase
-    .from("Order")
+    .from("orders")
     .insert({
       items,
       total,
