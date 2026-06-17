@@ -1,9 +1,11 @@
-import { Router, Request, Response } from "express";
+import { Router } from "express";
+import { getMenu } from "../controllers/menuController";
+import { createOrder } from "../controllers/orderController";
 
 const router = Router();
 
-router.get("/", (req: Request, res: Response) => {
-  res.json({ message: "Hello, world!" });
-});
+router.get("/menu", getMenu);
+
+router.post("/orders", createOrder);
 
 export default router;
