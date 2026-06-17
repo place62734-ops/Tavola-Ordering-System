@@ -7,7 +7,7 @@ const supabase = createClient(
 );
 
 export const fetchMenu = async (): Promise<MenuItem[]> => {
-  const { data, error } = await supabase.from("MenuItem").select("*");
+  const { data, error } = await supabase.from("menu_items").select("*");
 
   if (error) throw error;
   return data;
