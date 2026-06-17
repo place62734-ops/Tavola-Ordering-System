@@ -190,18 +190,7 @@ const navItems = ref([
 ]);
 
 // --- Category ---
-const categories = [
-  "全部",
-  "開胃菜",
-  "湯品",
-  "沙拉",
-  "義大利麵",
-  "燉飯",
-  "披薩",
-  "主菜",
-  "甜點",
-  "飲品",
-];
+const categories = ["全部", "義大利麵", "燉飯", "披薩", "甜點", "飲品"];
 const selectedCategory = ref("全部");
 
 // --- Search ---
