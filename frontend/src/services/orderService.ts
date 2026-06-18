@@ -8,3 +8,7 @@ export const submitOrder = (
 ): Promise<Order> => {
   return api.post("/orders", { items, form, total }).then((res) => res.data);
 };
+
+export const getOrder = (id: string): Promise<Order> => {
+  return api.get(`/orders/${id}`).then((res) => res.data);
+};
