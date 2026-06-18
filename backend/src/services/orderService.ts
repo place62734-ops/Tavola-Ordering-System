@@ -31,3 +31,10 @@ export const insertOrder = async (
   if (error) throw error;
   return data;
 };
+
+export const fetchOrders = async (): Promise<Order[]> => {
+  const { data, error } = await supabase.from("orders").select("*");
+
+  if (error) throw error;
+  return data;
+};
