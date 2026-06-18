@@ -1,5 +1,4 @@
 import { createRouter, createWebHistory } from "vue-router";
-import IntroView from "../views/IntroView.vue";
 import MenuView from "../views/MenuView.vue";
 import CheckoutView from "../views/CheckoutView.vue";
 import OrderCompleteView from "../views/OrderCompleteView.vue";
@@ -7,13 +6,8 @@ import OrderCompleteView from "../views/OrderCompleteView.vue";
 const routes = [
   {
     path: "/", // URL 地址，使用者訪問此頁面時的路徑
-    name: "Intro", // 路由名稱，可用來程式跳頁（router.push({ name: "HomePage" })）
-    component: IntroView, // 對應的頁面元件，會渲染到 <router-view />
-  },
-  {
-    path: "/menu",
-    name: "Menu",
-    component: MenuView,
+    name: "Menu", // 路由名稱，可用來程式跳頁（router.push({ name: "HomePage" })）
+    component: MenuView, // 對應的頁面元件，會渲染到 <router-view />
     meta: { title: "菜單" },
   },
   {
@@ -23,7 +17,7 @@ const routes = [
     meta: { title: "結帳" },
   },
   {
-    path: "/order-complete/:id",
+    path: "/orders/:id",
     name: "OrderComplete",
     component: OrderCompleteView,
     meta: { title: "訂單完成" },
