@@ -1,5 +1,3 @@
-# Restaurant Ordering System
-
 # 🍝 TAVOLA｜義式餐廳線上點餐系統
 
 - Vue 3 + TypeScript + Vite + Tailwind CSS + Node.js + Express + Supabase
@@ -139,5 +137,8 @@ docker run -p 3000:3000 --env-file .env tavola-backend
 ## 🔮 後續規劃
 
 - [ ] AI 推薦：輸入喜好描述，由 Gemini API 從菜單中推薦菜色
+- [ ] 測試
+
+- [ ] 管理後台
 - [ ] LinePay 付款整合
 - [ ] 預約取貨時段選擇

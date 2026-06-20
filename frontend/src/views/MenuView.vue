@@ -14,7 +14,7 @@
           <h1 class="text-lg font-bold text-[#C9A84C] tracking-widest uppercase leading-none">
             TAVOLA
           </h1>
-          <p class="text-[10px] text-[#C9A84C]/50 tracking-widest uppercase mt-0.5">義式外帶點餐</p>
+          <p class="text-[10px] text-[#C9A84C]/50 tracking-widest uppercase mt-0.5">線上點餐平台</p>
         </div>
       </div>
 

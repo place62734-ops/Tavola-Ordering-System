@@ -1,5 +1,3 @@
-// backend/src/controllers/orderController.ts
-
 import { Request, Response } from "express";
 import { insertOrder, fetchOrders } from "../services/orderService";
 
