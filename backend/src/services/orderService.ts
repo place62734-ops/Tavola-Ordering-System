@@ -6,6 +6,15 @@ const supabase = createClient(
   process.env.SUPABASE_SERVICE_ROLE_KEY!,
 );
 
+// 從Supabase取得訂單資料
+export const fetchOrders = async (): Promise<Order[]> => {
+  const { data, error } = await supabase.from("orders").select("*");
+
+  if (error) throw error;
+  return data;
+};
+
+// 新增訂單資料到Supabase
 export const insertOrder = async (
   items: OrderItem[],
   form: CheckoutForm,
@@ -27,13 +36,6 @@ export const insertOrder = async (
     })
     .select()
     .single();
-
-  if (error) throw error;
-  return data;
-};
-
-export const fetchOrders = async (): Promise<Order[]> => {
-  const { data, error } = await supabase.from("orders").select("*");
 
   if (error) throw error;
   return data;

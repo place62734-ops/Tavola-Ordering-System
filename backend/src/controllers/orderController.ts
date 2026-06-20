@@ -1,17 +1,8 @@
 import { Request, Response } from "express";
 import { insertOrder, fetchOrders } from "../services/orderService";
 
-export const createOrder = async (req: Request, res: Response) => {
-  try {
-    const { items, form, total } = req.body;
-    const order = await insertOrder(items, form, total);
-    res.status(201).json(order);
-  } catch (error) {
-    res.status(500).json({ error: "建立訂單失敗" });
-  }
-};
-
-export const getOrders = async (req: Request, res: Response) => {
+// GET:取得全部訂單資料
+export const getOrdersHandler = async (req: Request, res: Response) => {
   try {
     const orders = await fetchOrders();
     res.json(orders);
@@ -21,7 +12,8 @@ export const getOrders = async (req: Request, res: Response) => {
   }
 };
 
-export const getSingleOrder = async (req: Request, res: Response) => {
+// GET:取得單一訂單資料
+export const getSingleOrderHandler = async (req: Request, res: Response) => {
   try {
     const { id } = req.params;
 
@@ -34,5 +26,16 @@ export const getSingleOrder = async (req: Request, res: Response) => {
   } catch (error) {
     console.error(error);
     res.status(500).json({ error: "無法取得訂單" });
+  }
+};
+
+// POST:建立新訂單
+export const createOrderHandler = async (req: Request, res: Response) => {
+  try {
+    const { items, form, total } = req.body;
+    const order = await insertOrder(items, form, total);
+    res.status(201).json(order);
+  } catch (error) {
+    res.status(500).json({ error: "建立訂單失敗" });
   }
 };

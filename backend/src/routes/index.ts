@@ -1,16 +1,19 @@
 import { Router } from "express";
-import { getMenu } from "../controllers/menuController";
+import { getMenuHandler } from "../controllers/menuController";
 import {
-  createOrder,
-  getOrders,
-  getSingleOrder,
+  createOrderHandler,
+  getOrdersHandler,
+  getSingleOrderHandler,
 } from "../controllers/orderController";
+import { geminiRecommendationHandler } from "../controllers/geminiController";
 
 const router = Router();
 
-router.get("/menu", getMenu);
-router.get("/orders", getOrders);
-router.get("/orders/:id", getSingleOrder);
-router.post("/orders", createOrder);
+router.post("/gemini/recommend", geminiRecommendationHandler);
+
+router.get("/menu", getMenuHandler);
+router.get("/orders", getOrdersHandler);
+router.get("/orders/:id", getSingleOrderHandler);
+router.post("/orders", createOrderHandler);
 
 export default router;
