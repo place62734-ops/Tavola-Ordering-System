@@ -1,7 +1,7 @@
 import { Request, Response } from "express";
 import { fetchMenu } from "../services/menuService";
 
-// 取得全部菜單資料
+// GET:取得全部菜單資料
 export const getMenuHandler = async (req: Request, res: Response) => {
   try {
     const data = await fetchMenu();

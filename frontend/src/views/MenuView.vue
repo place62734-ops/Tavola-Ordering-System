@@ -236,6 +236,8 @@
     <!-- ── Cart Drawer ── -->
     <CartDrawer />
 
+    <AiRecommend />
+
     <!-- ── Toast ── -->
     <transition name="toast">
       <div
@@ -255,6 +257,7 @@ import { useMenu } from "@/composables/useMenu";
 import { useCartStore } from "@/stores/cart";
 import type { MenuItem } from "@/types";
 import CartDrawer from "@/components/CartDrawer.vue";
+import AiRecommend from "@/components/AiRecommendView.vue";
 
 const cart = useCartStore();
 

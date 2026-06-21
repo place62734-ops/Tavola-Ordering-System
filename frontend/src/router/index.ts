@@ -22,12 +22,6 @@ const routes = [
     component: OrderCompleteView,
     meta: { title: "訂單完成" },
   },
-  {
-    path: "/gemini/recommend",
-    name: "GeminiRecommendation",
-    component: () => import("../views/AiRecommendView.vue"),
-    meta: { title: "AI 推薦" },
-  },
 ];
 
 const router = createRouter({
