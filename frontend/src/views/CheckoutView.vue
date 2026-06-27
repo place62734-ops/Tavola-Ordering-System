@@ -68,14 +68,6 @@
       </section>
 
       <!-- ── Payment Method ── -->
-      <!--
-        目前只開放現金，純資訊卡片呈現（不暗示可互動），
-        跟上面「取貨方式」用一致的視覺語言。
-        之後要加 LinePay 時，把這裡換成跟原本的可選按鈕群組
-        （v-for + @click 切換 form.payment_method）即可，
-        CheckoutForm.payment_method 的 type 已經包含 "linepay"，
-        不需要再改 type。
-      -->
       <section>
         <h2 class="text-sm font-semibold text-[#C9A84C] tracking-wide mb-3">付款方式</h2>
         <div
